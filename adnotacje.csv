@@ -1,0 +1,6 @@
+start,end,reference,type
+0.0,6.75,mouse,jeden
+6.75,8.5,przejscie,przejscie
+8.5,13.75,computer keyboard,jeden
+13.75,15.5,przejscie,przejscie
+15.5,20.0,mouse + computer keyboard,kilka
