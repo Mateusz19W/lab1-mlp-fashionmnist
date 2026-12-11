@@ -1,0 +1,3 @@
+model,top1,frames
+ResNet50,computer keyboard,135
+MobileNetV3,mouse,135

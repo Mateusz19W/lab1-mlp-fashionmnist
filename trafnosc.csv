@@ -1,0 +1,5 @@
+model,start,end,reference,frames,hits,accuracy
+ResNet50,0.0,6.75,mouse,203,203,100.0
+ResNet50,8.5,13.75,computer keyboard,158,157,99.36708860759494
+MobileNetV3,0.0,6.75,mouse,203,203,100.0
+MobileNetV3,8.5,13.75,computer keyboard,158,155,98.10126582278481

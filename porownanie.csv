@@ -1,0 +1,601 @@
+frame,time,reference,type,ResNet50,MobileNetV3
+0,0.0,mouse,jeden,mouse,mouse
+1,0.03333333333333333,mouse,jeden,mouse,mouse
+2,0.06666666666666667,mouse,jeden,mouse,mouse
+3,0.1,mouse,jeden,mouse,mouse
+4,0.13333333333333333,mouse,jeden,mouse,mouse
+5,0.16666666666666666,mouse,jeden,mouse,mouse
+6,0.2,mouse,jeden,mouse,mouse
+7,0.23333333333333334,mouse,jeden,mouse,mouse
+8,0.26666666666666666,mouse,jeden,mouse,mouse
+9,0.3,mouse,jeden,mouse,mouse
+10,0.3333333333333333,mouse,jeden,mouse,mouse
+11,0.36666666666666664,mouse,jeden,mouse,mouse
+12,0.4,mouse,jeden,mouse,mouse
+13,0.43333333333333335,mouse,jeden,mouse,mouse
+14,0.4666666666666667,mouse,jeden,mouse,mouse
+15,0.5,mouse,jeden,mouse,mouse
+16,0.5333333333333333,mouse,jeden,mouse,mouse
+17,0.5666666666666667,mouse,jeden,mouse,mouse
+18,0.6,mouse,jeden,mouse,mouse
+19,0.6333333333333333,mouse,jeden,mouse,mouse
+20,0.6666666666666666,mouse,jeden,mouse,mouse
+21,0.7,mouse,jeden,mouse,mouse
+22,0.7333333333333333,mouse,jeden,mouse,mouse
+23,0.7666666666666667,mouse,jeden,mouse,mouse
+24,0.8,mouse,jeden,mouse,mouse
+25,0.8333333333333334,mouse,jeden,mouse,mouse
+26,0.8666666666666667,mouse,jeden,mouse,mouse
+27,0.9,mouse,jeden,mouse,mouse
+28,0.9333333333333333,mouse,jeden,mouse,mouse
+29,0.9666666666666667,mouse,jeden,mouse,mouse
+30,1.0,mouse,jeden,mouse,mouse
+31,1.0333333333333334,mouse,jeden,mouse,mouse
+32,1.0666666666666667,mouse,jeden,mouse,mouse
+33,1.1,mouse,jeden,mouse,mouse
+34,1.1333333333333333,mouse,jeden,mouse,mouse
+35,1.1666666666666667,mouse,jeden,mouse,mouse
+36,1.2,mouse,jeden,mouse,mouse
+37,1.2333333333333334,mouse,jeden,mouse,mouse
+38,1.2666666666666666,mouse,jeden,mouse,mouse
+39,1.3,mouse,jeden,mouse,mouse
+40,1.3333333333333333,mouse,jeden,mouse,mouse
+41,1.3666666666666667,mouse,jeden,mouse,mouse
+42,1.4,mouse,jeden,mouse,mouse
+43,1.4333333333333333,mouse,jeden,mouse,mouse
+44,1.4666666666666666,mouse,jeden,mouse,mouse
+45,1.5,mouse,jeden,mouse,mouse
+46,1.5333333333333334,mouse,jeden,mouse,mouse
+47,1.5666666666666667,mouse,jeden,mouse,mouse
+48,1.6,mouse,jeden,mouse,mouse
+49,1.6333333333333333,mouse,jeden,mouse,mouse
+50,1.6666666666666667,mouse,jeden,mouse,mouse
+51,1.7,mouse,jeden,mouse,mouse
+52,1.7333333333333334,mouse,jeden,mouse,mouse
+53,1.7666666666666666,mouse,jeden,mouse,mouse
+54,1.8,mouse,jeden,mouse,mouse
+55,1.8333333333333333,mouse,jeden,mouse,mouse
+56,1.8666666666666667,mouse,jeden,mouse,mouse
+57,1.9,mouse,jeden,mouse,mouse
+58,1.9333333333333333,mouse,jeden,mouse,mouse
+59,1.9666666666666666,mouse,jeden,mouse,mouse
+60,2.0,mouse,jeden,mouse,mouse
+61,2.033333333333333,mouse,jeden,mouse,mouse
+62,2.066666666666667,mouse,jeden,mouse,mouse
+63,2.1,mouse,jeden,mouse,mouse
+64,2.1333333333333333,mouse,jeden,mouse,mouse
+65,2.1666666666666665,mouse,jeden,mouse,mouse
+66,2.2,mouse,jeden,mouse,mouse
+67,2.2333333333333334,mouse,jeden,mouse,mouse
+68,2.2666666666666666,mouse,jeden,mouse,mouse
+69,2.3,mouse,jeden,mouse,mouse
+70,2.3333333333333335,mouse,jeden,mouse,mouse
+71,2.3666666666666667,mouse,jeden,mouse,mouse
+72,2.4,mouse,jeden,mouse,mouse
+73,2.433333333333333,mouse,jeden,mouse,mouse
+74,2.466666666666667,mouse,jeden,mouse,mouse
+75,2.5,mouse,jeden,mouse,mouse
+76,2.533333333333333,mouse,jeden,mouse,mouse
+77,2.566666666666667,mouse,jeden,mouse,mouse
+78,2.6,mouse,jeden,mouse,mouse
+79,2.6333333333333333,mouse,jeden,mouse,mouse
+80,2.6666666666666665,mouse,jeden,mouse,mouse
+81,2.7,mouse,jeden,mouse,mouse
+82,2.7333333333333334,mouse,jeden,mouse,mouse
+83,2.7666666666666666,mouse,jeden,mouse,mouse
+84,2.8,mouse,jeden,mouse,mouse
+85,2.8333333333333335,mouse,jeden,mouse,mouse
+86,2.8666666666666667,mouse,jeden,mouse,mouse
+87,2.9,mouse,jeden,mouse,mouse
+88,2.933333333333333,mouse,jeden,mouse,mouse
+89,2.966666666666667,mouse,jeden,mouse,mouse
+90,3.0,mouse,jeden,mouse,mouse
+91,3.033333333333333,mouse,jeden,mouse,mouse
+92,3.066666666666667,mouse,jeden,mouse,mouse
+93,3.1,mouse,jeden,mouse,mouse
+94,3.1333333333333333,mouse,jeden,mouse,mouse
+95,3.1666666666666665,mouse,jeden,mouse,mouse
+96,3.2,mouse,jeden,mouse,mouse
+97,3.2333333333333334,mouse,jeden,mouse,mouse
+98,3.2666666666666666,mouse,jeden,mouse,mouse
+99,3.3,mouse,jeden,mouse,mouse
+100,3.3333333333333335,mouse,jeden,mouse,mouse
+101,3.3666666666666667,mouse,jeden,mouse,mouse
+102,3.4,mouse,jeden,mouse,mouse
+103,3.433333333333333,mouse,jeden,mouse,mouse
+104,3.466666666666667,mouse,jeden,mouse,mouse
+105,3.5,mouse,jeden,mouse,mouse
+106,3.533333333333333,mouse,jeden,mouse,mouse
+107,3.566666666666667,mouse,jeden,mouse,mouse
+108,3.6,mouse,jeden,mouse,mouse
+109,3.6333333333333333,mouse,jeden,mouse,mouse
+110,3.6666666666666665,mouse,jeden,mouse,mouse
+111,3.7,mouse,jeden,mouse,mouse
+112,3.7333333333333334,mouse,jeden,mouse,mouse
+113,3.7666666666666666,mouse,jeden,mouse,mouse
+114,3.8,mouse,jeden,mouse,mouse
+115,3.8333333333333335,mouse,jeden,mouse,mouse
+116,3.8666666666666667,mouse,jeden,mouse,mouse
+117,3.9,mouse,jeden,mouse,mouse
+118,3.933333333333333,mouse,jeden,mouse,mouse
+119,3.966666666666667,mouse,jeden,mouse,mouse
+120,4.0,mouse,jeden,mouse,mouse
+121,4.033333333333333,mouse,jeden,mouse,mouse
+122,4.066666666666666,mouse,jeden,mouse,mouse
+123,4.1,mouse,jeden,mouse,mouse
+124,4.133333333333334,mouse,jeden,mouse,mouse
+125,4.166666666666667,mouse,jeden,mouse,mouse
+126,4.2,mouse,jeden,mouse,mouse
+127,4.233333333333333,mouse,jeden,mouse,mouse
+128,4.266666666666667,mouse,jeden,mouse,mouse
+129,4.3,mouse,jeden,mouse,mouse
+130,4.333333333333333,mouse,jeden,mouse,mouse
+131,4.366666666666666,mouse,jeden,mouse,mouse
+132,4.4,mouse,jeden,mouse,mouse
+133,4.433333333333334,mouse,jeden,mouse,mouse
+134,4.466666666666667,mouse,jeden,mouse,mouse
+135,4.5,mouse,jeden,mouse,mouse
+136,4.533333333333333,mouse,jeden,mouse,mouse
+137,4.566666666666666,mouse,jeden,mouse,mouse
+138,4.6,mouse,jeden,mouse,mouse
+139,4.633333333333334,mouse,jeden,mouse,mouse
+140,4.666666666666667,mouse,jeden,mouse,mouse
+141,4.7,mouse,jeden,mouse,mouse
+142,4.733333333333333,mouse,jeden,mouse,mouse
+143,4.766666666666667,mouse,jeden,mouse,mouse
+144,4.8,mouse,jeden,mouse,mouse
+145,4.833333333333333,mouse,jeden,mouse,mouse
+146,4.866666666666666,mouse,jeden,mouse,mouse
+147,4.9,mouse,jeden,mouse,mouse
+148,4.933333333333334,mouse,jeden,mouse,mouse
+149,4.966666666666667,mouse,jeden,mouse,mouse
+150,5.0,mouse,jeden,mouse,mouse
+151,5.033333333333333,mouse,jeden,mouse,mouse
+152,5.066666666666666,mouse,jeden,mouse,mouse
+153,5.1,mouse,jeden,mouse,mouse
+154,5.133333333333334,mouse,jeden,mouse,mouse
+155,5.166666666666667,mouse,jeden,mouse,mouse
+156,5.2,mouse,jeden,mouse,mouse
+157,5.233333333333333,mouse,jeden,mouse,mouse
+158,5.266666666666667,mouse,jeden,mouse,mouse
+159,5.3,mouse,jeden,mouse,mouse
+160,5.333333333333333,mouse,jeden,mouse,mouse
+161,5.366666666666666,mouse,jeden,mouse,mouse
+162,5.4,mouse,jeden,mouse,mouse
+163,5.433333333333334,mouse,jeden,mouse,mouse
+164,5.466666666666667,mouse,jeden,mouse,mouse
+165,5.5,mouse,jeden,mouse,mouse
+166,5.533333333333333,mouse,jeden,mouse,mouse
+167,5.566666666666666,mouse,jeden,mouse,mouse
+168,5.6,mouse,jeden,mouse,mouse
+169,5.633333333333334,mouse,jeden,mouse,mouse
+170,5.666666666666667,mouse,jeden,mouse,mouse
+171,5.7,mouse,jeden,mouse,mouse
+172,5.733333333333333,mouse,jeden,mouse,mouse
+173,5.766666666666667,mouse,jeden,mouse,mouse
+174,5.8,mouse,jeden,mouse,mouse
+175,5.833333333333333,mouse,jeden,mouse,mouse
+176,5.866666666666666,mouse,jeden,mouse,mouse
+177,5.9,mouse,jeden,mouse,mouse
+178,5.933333333333334,mouse,jeden,mouse,mouse
+179,5.966666666666667,mouse,jeden,mouse,mouse
+180,6.0,mouse,jeden,mouse,mouse
+181,6.033333333333333,mouse,jeden,mouse,mouse
+182,6.066666666666666,mouse,jeden,mouse,mouse
+183,6.1,mouse,jeden,mouse,mouse
+184,6.133333333333334,mouse,jeden,mouse,mouse
+185,6.166666666666667,mouse,jeden,mouse,mouse
+186,6.2,mouse,jeden,mouse,mouse
+187,6.233333333333333,mouse,jeden,mouse,mouse
+188,6.266666666666667,mouse,jeden,mouse,mouse
+189,6.3,mouse,jeden,mouse,mouse
+190,6.333333333333333,mouse,jeden,mouse,mouse
+191,6.366666666666666,mouse,jeden,mouse,mouse
+192,6.4,mouse,jeden,mouse,mouse
+193,6.433333333333334,mouse,jeden,mouse,mouse
+194,6.466666666666667,mouse,jeden,mouse,mouse
+195,6.5,mouse,jeden,mouse,mouse
+196,6.533333333333333,mouse,jeden,mouse,mouse
+197,6.566666666666666,mouse,jeden,mouse,mouse
+198,6.6,mouse,jeden,mouse,mouse
+199,6.633333333333334,mouse,jeden,mouse,mouse
+200,6.666666666666667,mouse,jeden,mouse,mouse
+201,6.7,mouse,jeden,mouse,mouse
+202,6.733333333333333,mouse,jeden,mouse,mouse
+203,6.766666666666667,przejscie,przejscie,mouse,mouse
+204,6.8,przejscie,przejscie,mouse,mouse
+205,6.833333333333333,przejscie,przejscie,mouse,mouse
+206,6.866666666666666,przejscie,przejscie,mouse,mouse
+207,6.9,przejscie,przejscie,mouse,mouse
+208,6.933333333333334,przejscie,przejscie,mouse,mouse
+209,6.966666666666667,przejscie,przejscie,swing,mouse
+210,7.0,przejscie,przejscie,swing,computer keyboard
+211,7.033333333333333,przejscie,przejscie,computer keyboard,computer keyboard
+212,7.066666666666666,przejscie,przejscie,computer keyboard,space bar
+213,7.1,przejscie,przejscie,computer keyboard,modem
+214,7.133333333333334,przejscie,przejscie,computer keyboard,modem
+215,7.166666666666667,przejscie,przejscie,computer keyboard,computer keyboard
+216,7.2,przejscie,przejscie,computer keyboard,computer keyboard
+217,7.233333333333333,przejscie,przejscie,computer keyboard,computer keyboard
+218,7.266666666666667,przejscie,przejscie,space bar,computer keyboard
+219,7.3,przejscie,przejscie,space bar,space bar
+220,7.333333333333333,przejscie,przejscie,remote control,computer keyboard
+221,7.366666666666666,przejscie,przejscie,remote control,computer keyboard
+222,7.4,przejscie,przejscie,remote control,computer keyboard
+223,7.433333333333334,przejscie,przejscie,remote control,computer keyboard
+224,7.466666666666667,przejscie,przejscie,space bar,computer keyboard
+225,7.5,przejscie,przejscie,space bar,computer keyboard
+226,7.533333333333333,przejscie,przejscie,space bar,computer keyboard
+227,7.566666666666666,przejscie,przejscie,space bar,computer keyboard
+228,7.6,przejscie,przejscie,space bar,space bar
+229,7.633333333333334,przejscie,przejscie,space bar,space bar
+230,7.666666666666667,przejscie,przejscie,space bar,space bar
+231,7.7,przejscie,przejscie,space bar,space bar
+232,7.733333333333333,przejscie,przejscie,space bar,computer keyboard
+233,7.766666666666667,przejscie,przejscie,space bar,computer keyboard
+234,7.8,przejscie,przejscie,space bar,space bar
+235,7.833333333333333,przejscie,przejscie,space bar,space bar
+236,7.866666666666666,przejscie,przejscie,space bar,space bar
+237,7.9,przejscie,przejscie,space bar,space bar
+238,7.933333333333334,przejscie,przejscie,space bar,space bar
+239,7.966666666666667,przejscie,przejscie,space bar,space bar
+240,8.0,przejscie,przejscie,space bar,space bar
+241,8.033333333333333,przejscie,przejscie,modem,Windsor tie
+242,8.066666666666666,przejscie,przejscie,mouse,space bar
+243,8.1,przejscie,przejscie,space bar,computer keyboard
+244,8.133333333333333,przejscie,przejscie,space bar,computer keyboard
+245,8.166666666666666,przejscie,przejscie,space bar,computer keyboard
+246,8.2,przejscie,przejscie,space bar,computer keyboard
+247,8.233333333333333,przejscie,przejscie,space bar,computer keyboard
+248,8.266666666666667,przejscie,przejscie,hand-held computer,computer keyboard
+249,8.3,przejscie,przejscie,computer keyboard,computer keyboard
+250,8.333333333333334,przejscie,przejscie,computer keyboard,computer keyboard
+251,8.366666666666667,przejscie,przejscie,space bar,computer keyboard
+252,8.4,przejscie,przejscie,computer keyboard,computer keyboard
+253,8.433333333333334,przejscie,przejscie,space bar,computer keyboard
+254,8.466666666666667,przejscie,przejscie,computer keyboard,computer keyboard
+255,8.5,computer keyboard,jeden,computer keyboard,computer keyboard
+256,8.533333333333333,computer keyboard,jeden,computer keyboard,computer keyboard
+257,8.566666666666666,computer keyboard,jeden,computer keyboard,computer keyboard
+258,8.6,computer keyboard,jeden,computer keyboard,computer keyboard
+259,8.633333333333333,computer keyboard,jeden,computer keyboard,computer keyboard
+260,8.666666666666666,computer keyboard,jeden,computer keyboard,computer keyboard
+261,8.7,computer keyboard,jeden,computer keyboard,computer keyboard
+262,8.733333333333333,computer keyboard,jeden,computer keyboard,computer keyboard
+263,8.766666666666667,computer keyboard,jeden,computer keyboard,computer keyboard
+264,8.8,computer keyboard,jeden,computer keyboard,computer keyboard
+265,8.833333333333334,computer keyboard,jeden,computer keyboard,computer keyboard
+266,8.866666666666667,computer keyboard,jeden,computer keyboard,computer keyboard
+267,8.9,computer keyboard,jeden,computer keyboard,computer keyboard
+268,8.933333333333334,computer keyboard,jeden,computer keyboard,computer keyboard
+269,8.966666666666667,computer keyboard,jeden,computer keyboard,computer keyboard
+270,9.0,computer keyboard,jeden,computer keyboard,computer keyboard
+271,9.033333333333333,computer keyboard,jeden,computer keyboard,computer keyboard
+272,9.066666666666666,computer keyboard,jeden,computer keyboard,computer keyboard
+273,9.1,computer keyboard,jeden,computer keyboard,computer keyboard
+274,9.133333333333333,computer keyboard,jeden,computer keyboard,computer keyboard
+275,9.166666666666666,computer keyboard,jeden,computer keyboard,computer keyboard
+276,9.2,computer keyboard,jeden,computer keyboard,computer keyboard
+277,9.233333333333333,computer keyboard,jeden,computer keyboard,computer keyboard
+278,9.266666666666667,computer keyboard,jeden,computer keyboard,computer keyboard
+279,9.3,computer keyboard,jeden,computer keyboard,remote control
+280,9.333333333333334,computer keyboard,jeden,computer keyboard,computer keyboard
+281,9.366666666666667,computer keyboard,jeden,computer keyboard,computer keyboard
+282,9.4,computer keyboard,jeden,computer keyboard,computer keyboard
+283,9.433333333333334,computer keyboard,jeden,computer keyboard,computer keyboard
+284,9.466666666666667,computer keyboard,jeden,computer keyboard,computer keyboard
+285,9.5,computer keyboard,jeden,computer keyboard,computer keyboard
+286,9.533333333333333,computer keyboard,jeden,computer keyboard,computer keyboard
+287,9.566666666666666,computer keyboard,jeden,computer keyboard,computer keyboard
+288,9.6,computer keyboard,jeden,computer keyboard,computer keyboard
+289,9.633333333333333,computer keyboard,jeden,computer keyboard,computer keyboard
+290,9.666666666666666,computer keyboard,jeden,computer keyboard,computer keyboard
+291,9.7,computer keyboard,jeden,computer keyboard,computer keyboard
+292,9.733333333333333,computer keyboard,jeden,computer keyboard,computer keyboard
+293,9.766666666666667,computer keyboard,jeden,computer keyboard,computer keyboard
+294,9.8,computer keyboard,jeden,computer keyboard,computer keyboard
+295,9.833333333333334,computer keyboard,jeden,computer keyboard,computer keyboard
+296,9.866666666666667,computer keyboard,jeden,computer keyboard,computer keyboard
+297,9.9,computer keyboard,jeden,computer keyboard,computer keyboard
+298,9.933333333333334,computer keyboard,jeden,computer keyboard,computer keyboard
+299,9.966666666666667,computer keyboard,jeden,computer keyboard,computer keyboard
+300,10.0,computer keyboard,jeden,computer keyboard,computer keyboard
+301,10.033333333333333,computer keyboard,jeden,computer keyboard,computer keyboard
+302,10.066666666666666,computer keyboard,jeden,computer keyboard,computer keyboard
+303,10.1,computer keyboard,jeden,computer keyboard,computer keyboard
+304,10.133333333333333,computer keyboard,jeden,computer keyboard,computer keyboard
+305,10.166666666666666,computer keyboard,jeden,computer keyboard,computer keyboard
+306,10.2,computer keyboard,jeden,computer keyboard,computer keyboard
+307,10.233333333333333,computer keyboard,jeden,computer keyboard,computer keyboard
+308,10.266666666666667,computer keyboard,jeden,computer keyboard,computer keyboard
+309,10.3,computer keyboard,jeden,computer keyboard,computer keyboard
+310,10.333333333333334,computer keyboard,jeden,computer keyboard,computer keyboard
+311,10.366666666666667,computer keyboard,jeden,computer keyboard,computer keyboard
+312,10.4,computer keyboard,jeden,computer keyboard,computer keyboard
+313,10.433333333333334,computer keyboard,jeden,computer keyboard,computer keyboard
+314,10.466666666666667,computer keyboard,jeden,computer keyboard,computer keyboard
+315,10.5,computer keyboard,jeden,computer keyboard,computer keyboard
+316,10.533333333333333,computer keyboard,jeden,computer keyboard,computer keyboard
+317,10.566666666666666,computer keyboard,jeden,computer keyboard,computer keyboard
+318,10.6,computer keyboard,jeden,computer keyboard,computer keyboard
+319,10.633333333333333,computer keyboard,jeden,computer keyboard,computer keyboard
+320,10.666666666666666,computer keyboard,jeden,computer keyboard,computer keyboard
+321,10.7,computer keyboard,jeden,computer keyboard,computer keyboard
+322,10.733333333333333,computer keyboard,jeden,computer keyboard,computer keyboard
+323,10.766666666666667,computer keyboard,jeden,computer keyboard,computer keyboard
+324,10.8,computer keyboard,jeden,computer keyboard,computer keyboard
+325,10.833333333333334,computer keyboard,jeden,computer keyboard,computer keyboard
+326,10.866666666666667,computer keyboard,jeden,computer keyboard,computer keyboard
+327,10.9,computer keyboard,jeden,computer keyboard,computer keyboard
+328,10.933333333333334,computer keyboard,jeden,computer keyboard,computer keyboard
+329,10.966666666666667,computer keyboard,jeden,computer keyboard,computer keyboard
+330,11.0,computer keyboard,jeden,computer keyboard,computer keyboard
+331,11.033333333333333,computer keyboard,jeden,computer keyboard,computer keyboard
+332,11.066666666666666,computer keyboard,jeden,computer keyboard,computer keyboard
+333,11.1,computer keyboard,jeden,computer keyboard,computer keyboard
+334,11.133333333333333,computer keyboard,jeden,computer keyboard,computer keyboard
+335,11.166666666666666,computer keyboard,jeden,computer keyboard,remote control
+336,11.2,computer keyboard,jeden,computer keyboard,remote control
+337,11.233333333333333,computer keyboard,jeden,computer keyboard,computer keyboard
+338,11.266666666666667,computer keyboard,jeden,computer keyboard,computer keyboard
+339,11.3,computer keyboard,jeden,computer keyboard,computer keyboard
+340,11.333333333333334,computer keyboard,jeden,computer keyboard,computer keyboard
+341,11.366666666666667,computer keyboard,jeden,computer keyboard,computer keyboard
+342,11.4,computer keyboard,jeden,computer keyboard,computer keyboard
+343,11.433333333333334,computer keyboard,jeden,computer keyboard,computer keyboard
+344,11.466666666666667,computer keyboard,jeden,computer keyboard,computer keyboard
+345,11.5,computer keyboard,jeden,computer keyboard,computer keyboard
+346,11.533333333333333,computer keyboard,jeden,computer keyboard,computer keyboard
+347,11.566666666666666,computer keyboard,jeden,computer keyboard,computer keyboard
+348,11.6,computer keyboard,jeden,computer keyboard,computer keyboard
+349,11.633333333333333,computer keyboard,jeden,computer keyboard,computer keyboard
+350,11.666666666666666,computer keyboard,jeden,computer keyboard,computer keyboard
+351,11.7,computer keyboard,jeden,computer keyboard,computer keyboard
+352,11.733333333333333,computer keyboard,jeden,computer keyboard,computer keyboard
+353,11.766666666666667,computer keyboard,jeden,computer keyboard,computer keyboard
+354,11.8,computer keyboard,jeden,computer keyboard,computer keyboard
+355,11.833333333333334,computer keyboard,jeden,computer keyboard,computer keyboard
+356,11.866666666666667,computer keyboard,jeden,computer keyboard,computer keyboard
+357,11.9,computer keyboard,jeden,computer keyboard,computer keyboard
+358,11.933333333333334,computer keyboard,jeden,computer keyboard,computer keyboard
+359,11.966666666666667,computer keyboard,jeden,computer keyboard,computer keyboard
+360,12.0,computer keyboard,jeden,computer keyboard,computer keyboard
+361,12.033333333333333,computer keyboard,jeden,computer keyboard,computer keyboard
+362,12.066666666666666,computer keyboard,jeden,computer keyboard,computer keyboard
+363,12.1,computer keyboard,jeden,computer keyboard,computer keyboard
+364,12.133333333333333,computer keyboard,jeden,computer keyboard,computer keyboard
+365,12.166666666666666,computer keyboard,jeden,computer keyboard,computer keyboard
+366,12.2,computer keyboard,jeden,computer keyboard,computer keyboard
+367,12.233333333333333,computer keyboard,jeden,computer keyboard,computer keyboard
+368,12.266666666666667,computer keyboard,jeden,computer keyboard,computer keyboard
+369,12.3,computer keyboard,jeden,computer keyboard,computer keyboard
+370,12.333333333333334,computer keyboard,jeden,computer keyboard,computer keyboard
+371,12.366666666666667,computer keyboard,jeden,computer keyboard,computer keyboard
+372,12.4,computer keyboard,jeden,computer keyboard,computer keyboard
+373,12.433333333333334,computer keyboard,jeden,computer keyboard,computer keyboard
+374,12.466666666666667,computer keyboard,jeden,computer keyboard,computer keyboard
+375,12.5,computer keyboard,jeden,computer keyboard,computer keyboard
+376,12.533333333333333,computer keyboard,jeden,computer keyboard,computer keyboard
+377,12.566666666666666,computer keyboard,jeden,computer keyboard,computer keyboard
+378,12.6,computer keyboard,jeden,computer keyboard,computer keyboard
+379,12.633333333333333,computer keyboard,jeden,computer keyboard,computer keyboard
+380,12.666666666666666,computer keyboard,jeden,computer keyboard,computer keyboard
+381,12.7,computer keyboard,jeden,computer keyboard,computer keyboard
+382,12.733333333333333,computer keyboard,jeden,computer keyboard,computer keyboard
+383,12.766666666666667,computer keyboard,jeden,computer keyboard,computer keyboard
+384,12.8,computer keyboard,jeden,computer keyboard,computer keyboard
+385,12.833333333333334,computer keyboard,jeden,computer keyboard,computer keyboard
+386,12.866666666666667,computer keyboard,jeden,computer keyboard,computer keyboard
+387,12.9,computer keyboard,jeden,computer keyboard,computer keyboard
+388,12.933333333333334,computer keyboard,jeden,computer keyboard,computer keyboard
+389,12.966666666666667,computer keyboard,jeden,computer keyboard,computer keyboard
+390,13.0,computer keyboard,jeden,computer keyboard,computer keyboard
+391,13.033333333333333,computer keyboard,jeden,computer keyboard,computer keyboard
+392,13.066666666666666,computer keyboard,jeden,computer keyboard,computer keyboard
+393,13.1,computer keyboard,jeden,computer keyboard,computer keyboard
+394,13.133333333333333,computer keyboard,jeden,computer keyboard,computer keyboard
+395,13.166666666666666,computer keyboard,jeden,computer keyboard,computer keyboard
+396,13.2,computer keyboard,jeden,computer keyboard,computer keyboard
+397,13.233333333333333,computer keyboard,jeden,computer keyboard,computer keyboard
+398,13.266666666666667,computer keyboard,jeden,computer keyboard,computer keyboard
+399,13.3,computer keyboard,jeden,computer keyboard,computer keyboard
+400,13.333333333333334,computer keyboard,jeden,computer keyboard,computer keyboard
+401,13.366666666666667,computer keyboard,jeden,computer keyboard,computer keyboard
+402,13.4,computer keyboard,jeden,computer keyboard,computer keyboard
+403,13.433333333333334,computer keyboard,jeden,computer keyboard,computer keyboard
+404,13.466666666666667,computer keyboard,jeden,computer keyboard,computer keyboard
+405,13.5,computer keyboard,jeden,computer keyboard,computer keyboard
+406,13.533333333333333,computer keyboard,jeden,computer keyboard,computer keyboard
+407,13.566666666666666,computer keyboard,jeden,computer keyboard,computer keyboard
+408,13.6,computer keyboard,jeden,computer keyboard,computer keyboard
+409,13.633333333333333,computer keyboard,jeden,computer keyboard,computer keyboard
+410,13.666666666666666,computer keyboard,jeden,mouse,computer keyboard
+411,13.7,computer keyboard,jeden,computer keyboard,computer keyboard
+412,13.733333333333333,computer keyboard,jeden,computer keyboard,computer keyboard
+413,13.766666666666667,przejscie,przejscie,space bar,computer keyboard
+414,13.8,przejscie,przejscie,computer keyboard,computer keyboard
+415,13.833333333333334,przejscie,przejscie,computer keyboard,computer keyboard
+416,13.866666666666667,przejscie,przejscie,computer keyboard,computer keyboard
+417,13.9,przejscie,przejscie,computer keyboard,computer keyboard
+418,13.933333333333334,przejscie,przejscie,remote control,computer keyboard
+419,13.966666666666667,przejscie,przejscie,computer keyboard,computer keyboard
+420,14.0,przejscie,przejscie,computer keyboard,computer keyboard
+421,14.033333333333333,przejscie,przejscie,computer keyboard,computer keyboard
+422,14.066666666666666,przejscie,przejscie,computer keyboard,computer keyboard
+423,14.1,przejscie,przejscie,computer keyboard,computer keyboard
+424,14.133333333333333,przejscie,przejscie,computer keyboard,computer keyboard
+425,14.166666666666666,przejscie,przejscie,computer keyboard,computer keyboard
+426,14.2,przejscie,przejscie,computer keyboard,computer keyboard
+427,14.233333333333333,przejscie,przejscie,computer keyboard,computer keyboard
+428,14.266666666666667,przejscie,przejscie,computer keyboard,computer keyboard
+429,14.3,przejscie,przejscie,computer keyboard,computer keyboard
+430,14.333333333333334,przejscie,przejscie,computer keyboard,computer keyboard
+431,14.366666666666667,przejscie,przejscie,computer keyboard,computer keyboard
+432,14.4,przejscie,przejscie,computer keyboard,computer keyboard
+433,14.433333333333334,przejscie,przejscie,computer keyboard,computer keyboard
+434,14.466666666666667,przejscie,przejscie,computer keyboard,computer keyboard
+435,14.5,przejscie,przejscie,computer keyboard,computer keyboard
+436,14.533333333333333,przejscie,przejscie,computer keyboard,computer keyboard
+437,14.566666666666666,przejscie,przejscie,computer keyboard,computer keyboard
+438,14.6,przejscie,przejscie,computer keyboard,computer keyboard
+439,14.633333333333333,przejscie,przejscie,computer keyboard,computer keyboard
+440,14.666666666666666,przejscie,przejscie,computer keyboard,computer keyboard
+441,14.7,przejscie,przejscie,computer keyboard,computer keyboard
+442,14.733333333333333,przejscie,przejscie,computer keyboard,computer keyboard
+443,14.766666666666667,przejscie,przejscie,computer keyboard,computer keyboard
+444,14.8,przejscie,przejscie,computer keyboard,computer keyboard
+445,14.833333333333334,przejscie,przejscie,computer keyboard,computer keyboard
+446,14.866666666666667,przejscie,przejscie,computer keyboard,computer keyboard
+447,14.9,przejscie,przejscie,computer keyboard,computer keyboard
+448,14.933333333333334,przejscie,przejscie,computer keyboard,computer keyboard
+449,14.966666666666667,przejscie,przejscie,computer keyboard,computer keyboard
+450,15.0,przejscie,przejscie,computer keyboard,computer keyboard
+451,15.033333333333333,przejscie,przejscie,computer keyboard,computer keyboard
+452,15.066666666666666,przejscie,przejscie,computer keyboard,computer keyboard
+453,15.1,przejscie,przejscie,computer keyboard,mouse
+454,15.133333333333333,przejscie,przejscie,computer keyboard,mouse
+455,15.166666666666666,przejscie,przejscie,computer keyboard,mouse
+456,15.2,przejscie,przejscie,computer keyboard,mouse
+457,15.233333333333333,przejscie,przejscie,computer keyboard,mouse
+458,15.266666666666667,przejscie,przejscie,computer keyboard,mouse
+459,15.3,przejscie,przejscie,computer keyboard,mouse
+460,15.333333333333334,przejscie,przejscie,computer keyboard,mouse
+461,15.366666666666667,przejscie,przejscie,computer keyboard,mouse
+462,15.4,przejscie,przejscie,computer keyboard,mouse
+463,15.433333333333334,przejscie,przejscie,computer keyboard,mouse
+464,15.466666666666667,przejscie,przejscie,computer keyboard,mouse
+465,15.5,mouse + computer keyboard,kilka,computer keyboard,mouse
+466,15.533333333333333,mouse + computer keyboard,kilka,computer keyboard,mouse
+467,15.566666666666666,mouse + computer keyboard,kilka,computer keyboard,mouse
+468,15.6,mouse + computer keyboard,kilka,computer keyboard,mouse
+469,15.633333333333333,mouse + computer keyboard,kilka,computer keyboard,mouse
+470,15.666666666666666,mouse + computer keyboard,kilka,computer keyboard,mouse
+471,15.7,mouse + computer keyboard,kilka,computer keyboard,mouse
+472,15.733333333333333,mouse + computer keyboard,kilka,computer keyboard,mouse
+473,15.766666666666667,mouse + computer keyboard,kilka,computer keyboard,mouse
+474,15.8,mouse + computer keyboard,kilka,computer keyboard,mouse
+475,15.833333333333334,mouse + computer keyboard,kilka,computer keyboard,mouse
+476,15.866666666666667,mouse + computer keyboard,kilka,computer keyboard,mouse
+477,15.9,mouse + computer keyboard,kilka,computer keyboard,mouse
+478,15.933333333333334,mouse + computer keyboard,kilka,computer keyboard,mouse
+479,15.966666666666667,mouse + computer keyboard,kilka,computer keyboard,mouse
+480,16.0,mouse + computer keyboard,kilka,computer keyboard,mouse
+481,16.033333333333335,mouse + computer keyboard,kilka,computer keyboard,mouse
+482,16.066666666666666,mouse + computer keyboard,kilka,computer keyboard,mouse
+483,16.1,mouse + computer keyboard,kilka,computer keyboard,mouse
+484,16.133333333333333,mouse + computer keyboard,kilka,computer keyboard,mouse
+485,16.166666666666668,mouse + computer keyboard,kilka,computer keyboard,mouse
+486,16.2,mouse + computer keyboard,kilka,computer keyboard,mouse
+487,16.233333333333334,mouse + computer keyboard,kilka,computer keyboard,mouse
+488,16.266666666666666,mouse + computer keyboard,kilka,computer keyboard,mouse
+489,16.3,mouse + computer keyboard,kilka,computer keyboard,mouse
+490,16.333333333333332,mouse + computer keyboard,kilka,computer keyboard,mouse
+491,16.366666666666667,mouse + computer keyboard,kilka,computer keyboard,mouse
+492,16.4,mouse + computer keyboard,kilka,computer keyboard,mouse
+493,16.433333333333334,mouse + computer keyboard,kilka,computer keyboard,mouse
+494,16.466666666666665,mouse + computer keyboard,kilka,computer keyboard,mouse
+495,16.5,mouse + computer keyboard,kilka,computer keyboard,mouse
+496,16.533333333333335,mouse + computer keyboard,kilka,computer keyboard,mouse
+497,16.566666666666666,mouse + computer keyboard,kilka,computer keyboard,mouse
+498,16.6,mouse + computer keyboard,kilka,computer keyboard,mouse
+499,16.633333333333333,mouse + computer keyboard,kilka,computer keyboard,mouse
+500,16.666666666666668,mouse + computer keyboard,kilka,computer keyboard,mouse
+501,16.7,mouse + computer keyboard,kilka,computer keyboard,mouse
+502,16.733333333333334,mouse + computer keyboard,kilka,computer keyboard,mouse
+503,16.766666666666666,mouse + computer keyboard,kilka,computer keyboard,mouse
+504,16.8,mouse + computer keyboard,kilka,computer keyboard,mouse
+505,16.833333333333332,mouse + computer keyboard,kilka,computer keyboard,mouse
+506,16.866666666666667,mouse + computer keyboard,kilka,computer keyboard,mouse
+507,16.9,mouse + computer keyboard,kilka,computer keyboard,mouse
+508,16.933333333333334,mouse + computer keyboard,kilka,computer keyboard,mouse
+509,16.966666666666665,mouse + computer keyboard,kilka,computer keyboard,mouse
+510,17.0,mouse + computer keyboard,kilka,computer keyboard,mouse
+511,17.033333333333335,mouse + computer keyboard,kilka,computer keyboard,mouse
+512,17.066666666666666,mouse + computer keyboard,kilka,computer keyboard,mouse
+513,17.1,mouse + computer keyboard,kilka,computer keyboard,mouse
+514,17.133333333333333,mouse + computer keyboard,kilka,computer keyboard,mouse
+515,17.166666666666668,mouse + computer keyboard,kilka,computer keyboard,mouse
+516,17.2,mouse + computer keyboard,kilka,computer keyboard,mouse
+517,17.233333333333334,mouse + computer keyboard,kilka,computer keyboard,mouse
+518,17.266666666666666,mouse + computer keyboard,kilka,computer keyboard,mouse
+519,17.3,mouse + computer keyboard,kilka,computer keyboard,mouse
+520,17.333333333333332,mouse + computer keyboard,kilka,computer keyboard,mouse
+521,17.366666666666667,mouse + computer keyboard,kilka,computer keyboard,mouse
+522,17.4,mouse + computer keyboard,kilka,computer keyboard,mouse
+523,17.433333333333334,mouse + computer keyboard,kilka,computer keyboard,mouse
+524,17.466666666666665,mouse + computer keyboard,kilka,computer keyboard,mouse
+525,17.5,mouse + computer keyboard,kilka,computer keyboard,mouse
+526,17.533333333333335,mouse + computer keyboard,kilka,computer keyboard,mouse
+527,17.566666666666666,mouse + computer keyboard,kilka,computer keyboard,mouse
+528,17.6,mouse + computer keyboard,kilka,computer keyboard,mouse
+529,17.633333333333333,mouse + computer keyboard,kilka,computer keyboard,mouse
+530,17.666666666666668,mouse + computer keyboard,kilka,computer keyboard,mouse
+531,17.7,mouse + computer keyboard,kilka,computer keyboard,mouse
+532,17.733333333333334,mouse + computer keyboard,kilka,computer keyboard,mouse
+533,17.766666666666666,mouse + computer keyboard,kilka,computer keyboard,mouse
+534,17.8,mouse + computer keyboard,kilka,computer keyboard,mouse
+535,17.833333333333332,mouse + computer keyboard,kilka,computer keyboard,mouse
+536,17.866666666666667,mouse + computer keyboard,kilka,computer keyboard,mouse
+537,17.9,mouse + computer keyboard,kilka,computer keyboard,mouse
+538,17.933333333333334,mouse + computer keyboard,kilka,computer keyboard,mouse
+539,17.966666666666665,mouse + computer keyboard,kilka,computer keyboard,mouse
+540,18.0,mouse + computer keyboard,kilka,computer keyboard,mouse
+541,18.033333333333335,mouse + computer keyboard,kilka,computer keyboard,mouse
+542,18.066666666666666,mouse + computer keyboard,kilka,computer keyboard,mouse
+543,18.1,mouse + computer keyboard,kilka,computer keyboard,mouse
+544,18.133333333333333,mouse + computer keyboard,kilka,computer keyboard,mouse
+545,18.166666666666668,mouse + computer keyboard,kilka,computer keyboard,mouse
+546,18.2,mouse + computer keyboard,kilka,computer keyboard,mouse
+547,18.233333333333334,mouse + computer keyboard,kilka,computer keyboard,mouse
+548,18.266666666666666,mouse + computer keyboard,kilka,computer keyboard,mouse
+549,18.3,mouse + computer keyboard,kilka,computer keyboard,mouse
+550,18.333333333333332,mouse + computer keyboard,kilka,computer keyboard,mouse
+551,18.366666666666667,mouse + computer keyboard,kilka,computer keyboard,mouse
+552,18.4,mouse + computer keyboard,kilka,computer keyboard,mouse
+553,18.433333333333334,mouse + computer keyboard,kilka,computer keyboard,mouse
+554,18.466666666666665,mouse + computer keyboard,kilka,computer keyboard,mouse
+555,18.5,mouse + computer keyboard,kilka,computer keyboard,mouse
+556,18.533333333333335,mouse + computer keyboard,kilka,computer keyboard,mouse
+557,18.566666666666666,mouse + computer keyboard,kilka,computer keyboard,mouse
+558,18.6,mouse + computer keyboard,kilka,computer keyboard,mouse
+559,18.633333333333333,mouse + computer keyboard,kilka,computer keyboard,mouse
+560,18.666666666666668,mouse + computer keyboard,kilka,computer keyboard,mouse
+561,18.7,mouse + computer keyboard,kilka,computer keyboard,mouse
+562,18.733333333333334,mouse + computer keyboard,kilka,computer keyboard,mouse
+563,18.766666666666666,mouse + computer keyboard,kilka,computer keyboard,mouse
+564,18.8,mouse + computer keyboard,kilka,computer keyboard,mouse
+565,18.833333333333332,mouse + computer keyboard,kilka,computer keyboard,mouse
+566,18.866666666666667,mouse + computer keyboard,kilka,computer keyboard,mouse
+567,18.9,mouse + computer keyboard,kilka,computer keyboard,mouse
+568,18.933333333333334,mouse + computer keyboard,kilka,computer keyboard,mouse
+569,18.966666666666665,mouse + computer keyboard,kilka,computer keyboard,mouse
+570,19.0,mouse + computer keyboard,kilka,computer keyboard,mouse
+571,19.033333333333335,mouse + computer keyboard,kilka,computer keyboard,mouse
+572,19.066666666666666,mouse + computer keyboard,kilka,computer keyboard,mouse
+573,19.1,mouse + computer keyboard,kilka,computer keyboard,mouse
+574,19.133333333333333,mouse + computer keyboard,kilka,computer keyboard,mouse
+575,19.166666666666668,mouse + computer keyboard,kilka,computer keyboard,mouse
+576,19.2,mouse + computer keyboard,kilka,computer keyboard,mouse
+577,19.233333333333334,mouse + computer keyboard,kilka,computer keyboard,mouse
+578,19.266666666666666,mouse + computer keyboard,kilka,computer keyboard,mouse
+579,19.3,mouse + computer keyboard,kilka,computer keyboard,mouse
+580,19.333333333333332,mouse + computer keyboard,kilka,computer keyboard,mouse
+581,19.366666666666667,mouse + computer keyboard,kilka,computer keyboard,mouse
+582,19.4,mouse + computer keyboard,kilka,computer keyboard,mouse
+583,19.433333333333334,mouse + computer keyboard,kilka,computer keyboard,mouse
+584,19.466666666666665,mouse + computer keyboard,kilka,computer keyboard,mouse
+585,19.5,mouse + computer keyboard,kilka,computer keyboard,mouse
+586,19.533333333333335,mouse + computer keyboard,kilka,computer keyboard,mouse
+587,19.566666666666666,mouse + computer keyboard,kilka,computer keyboard,mouse
+588,19.6,mouse + computer keyboard,kilka,computer keyboard,mouse
+589,19.633333333333333,mouse + computer keyboard,kilka,computer keyboard,mouse
+590,19.666666666666668,mouse + computer keyboard,kilka,computer keyboard,mouse
+591,19.7,mouse + computer keyboard,kilka,computer keyboard,mouse
+592,19.733333333333334,mouse + computer keyboard,kilka,computer keyboard,mouse
+593,19.766666666666666,mouse + computer keyboard,kilka,computer keyboard,mouse
+594,19.8,mouse + computer keyboard,kilka,computer keyboard,mouse
+595,19.833333333333332,mouse + computer keyboard,kilka,computer keyboard,mouse
+596,19.866666666666667,mouse + computer keyboard,kilka,computer keyboard,mouse
+597,19.9,mouse + computer keyboard,kilka,computer keyboard,mouse
+598,19.933333333333334,mouse + computer keyboard,kilka,computer keyboard,mouse
+599,19.966666666666665,mouse + computer keyboard,kilka,computer keyboard,mouse

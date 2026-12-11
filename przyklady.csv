@@ -1,0 +1,3 @@
+model,frame,time,reference,top1
+ResNet50,410,13.666666666666666,computer keyboard,mouse
+MobileNetV3,335,11.166666666666666,computer keyboard,remote control
